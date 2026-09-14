@@ -1,4 +1,4 @@
-# 💧 AquaSense – Arduino Water Level Indicator
+# 💧 AquaSense 
 
 AquaSense is an Arduino-powered water level indicator that uses an ultrasonic sensor to detect the water level inside a tank or container. The measured distance is displayed in real time on a 0.96" OLED screen, giving you a clear view of the current water level. It’s a simple yet effective project for automation, home monitoring, or robotics.
 
